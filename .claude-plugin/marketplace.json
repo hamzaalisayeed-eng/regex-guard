@@ -1,0 +1,12 @@
+{
+  "name": "regex-guard",
+  "description": "Finds, proves and repairs slow regular expressions in your own code.",
+  "owner": { "name": "hamzaalisayeed-eng" },
+  "plugins": [
+    {
+      "name": "regex-guard",
+      "source": "./",
+      "description": "Finds regular expressions that can hang your code, proves it in the real engine, and checks that the repaired pattern still behaves the same."
+    }
+  ]
+}

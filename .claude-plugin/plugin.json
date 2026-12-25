@@ -1,0 +1,10 @@
+{
+  "name": "regex-guard",
+  "description": "Finds regular expressions that can hang your code, proves it in the real engine, and checks that the repaired pattern still behaves the same.",
+  "version": "1.0.0",
+  "author": { "name": "hamzaalisayeed-eng" },
+  "homepage": "https://github.com/hamzaalisayeed-eng/regex-guard",
+  "repository": "https://github.com/hamzaalisayeed-eng/regex-guard",
+  "license": "MIT",
+  "keywords": ["regex", "redos", "security", "performance", "python", "javascript", "static-analysis"]
+}
